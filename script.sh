@@ -1,0 +1,4 @@
+
+#! bin/bash
+
+HOLA BIENVENIDO A MI SCRIPT 
